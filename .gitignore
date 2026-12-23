@@ -1,0 +1,15 @@
+# Build output & runtime user state
+dist/
+*.exe
+*.pdb
+*.tmp
+config.json
+hidden_state.json
+
+# IDE / OS junk
+.vs/
+.vscode/
+bin/
+obj/
+Thumbs.db
+desktop.ini
